@@ -1,0 +1,9 @@
+{
+  "name": "undangan-bali",
+  "version": "1.0.0",
+  "description": "Undangan pernikahan digital bernuansa Bali",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Undangan Pawiwahan</title>
+  <meta name="description" content="Undangan digital pernikahan adat Bali.">
+  <meta name="theme-color" content="#2a0b08">
+  <meta property="og:title" content="Undangan Pawiwahan">
+  <meta property="og:description" content="Undangan digital pernikahan adat Bali.">
+  <meta property="og:image" content="assets/img/gapura.svg">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Mulish:wght@400;600;700&family=Noto+Sans+Balinese&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <noscript><style>#sampul{display:none}body{overflow:auto}</style></noscript>
+</head>
+<body class="terkunci">
+
+  <!-- Sampul: gerbang candi bentar yang terbelah saat undangan dibuka -->
+  <section id="sampul" aria-label="Sampul undangan">
+    <div class="langit"></div>
+    <div class="separuh kiri"><img src="assets/img/gerbang-separuh.svg" alt="" width="200" height="600"></div>
+    <div class="separuh kanan"><img src="assets/img/gerbang-separuh.svg" alt="" width="200" height="600"></div>
+    <div class="isi-sampul">
+      <div class="sampul-atas">
+        <p class="aksara" lang="ban">ᬒᬁ ᬲ᭄ᬯᬲ᭄ᬢ᭄ᬬᬲ᭄ᬢᬸ</p>
+        <p class="salam">Om Swastyastu</p>
+        <h1 class="nama-sampul">
+          <span data-isi="pria.panggilan"></span>
+          <span class="dan" aria-hidden="true">&amp;</span>
+          <span data-isi="wanita.panggilan"></span>
+        </h1>
+        <p class="tanggal-sampul" data-tanggal></p>
+      </div>
+      <div class="sampul-bawah">
+        <p class="tamu" id="tamu-sampul" hidden>Kepada Yth.<strong data-tamu></strong></p>
+        <button type="button" id="buka" class="tombol">Buka undangan</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="halaman">
+    <aside class="panel" aria-hidden="true">
+      <img src="assets/img/pura.svg" alt="">
+      <div class="panel-isi">
+        <p class="aksara" lang="ban">ᬒᬁ ᬲ᭄ᬯᬲ᭄ᬢ᭄ᬬᬲ᭄ᬢᬸ</p>
+        <p class="nama-panel">
+          <span data-isi="pria.panggilan"></span>
+          <span class="dan">&amp;</span>
+          <span data-isi="wanita.panggilan"></span>
+        </p>
+        <p class="tanggal-panel" data-tanggal></p>
+      </div>
+    </aside>
+
+    <main id="utama">
+      <section id="pembuka" class="bagian merah">
+        <img class="banner" src="assets/img/pura.svg" alt="Meru bertingkat di pura saat senja" width="800" height="1000">
+        <div class="isi">
+          <p class="aksara" lang="ban">ᬒᬁ ᬲ᭄ᬯᬲ᭄ᬢ᭄ᬬᬲ᭄ᬢᬸ</p>
+          <h2 class="salam-besar">Om Swastyastu</h2>
+          <p data-isi="kalimatPembuka"></p>
+          <div class="kartu-tamu" id="tamu-isi" hidden>
+            <p>Kepada Yth.</p>
+            <p class="nama-tamu" data-tamu></p>
+          </div>
+          <p class="nama-mobile">
+            <span data-isi="pria.panggilan"></span>
+            <span class="dan" aria-hidden="true">&amp;</span>
+            <span data-isi="wanita.panggilan"></span>
+          </p>
+        </div>
+      </section>
+
+      <div class="poleng" aria-hidden="true"></div>
+
+      <section id="mempelai" class="bagian hijau" aria-labelledby="j-mempelai">
+        <div class="isi">
+          <h2 id="j-mempelai">Mempelai</h2>
+          <div class="pasangan">
+            <article class="orang">
+              <img data-src="pria.foto" alt="Foto mempelai pria" width="600" height="600">
+              <h3 data-isi="pria.panggilan"></h3>
+              <p class="lengkap" data-isi="pria.lengkap"></p>
+              <p data-isi="pria.orangTua"></p>
+              <p class="alamat" data-isi="pria.alamat"></p>
+            </article>
+            <p class="dan-besar" aria-hidden="true">&amp;</p>
+            <article class="orang">
+              <img data-src="wanita.foto" alt="Foto mempelai wanita" width="600" height="600">
+              <h3 data-isi="wanita.panggilan"></h3>
+              <p class="lengkap" data-isi="wanita.lengkap"></p>
+              <p data-isi="wanita.orangTua"></p>
+              <p class="alamat" data-isi="wanita.alamat"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div class="poleng" aria-hidden="true"></div>
+
+      <section id="waktu" class="bagian merah" aria-labelledby="j-waktu">
+        <div class="isi">
+          <h2 id="j-waktu">Hari bahagia kami</h2>
+          <p class="tanggal-besar" data-tanggal></p>
+          <p class="hitung-judul" id="hitung-judul">Menuju upacara pawiwahan</p>
+          <div class="hitung" id="hitung" role="timer" aria-labelledby="hitung-judul">
+            <div><b data-unit="hari">0</b><span>hari</span></div>
+            <div><b data-unit="jam">00</b><span>jam</span></div>
+            <div><b data-unit="menit">00</b><span>menit</span></div>
+            <div><b data-unit="detik">00</b><span>detik</span></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="poleng" aria-hidden="true"></div>
+
+      <section id="acara" class="bagian hijau" aria-labelledby="j-acara">
+        <div class="isi">
+          <h2 id="j-acara">Rangkaian acara</h2>
+          <div id="daftar-acara"></div>
+        </div>
+      </section>
+
+      <div class="poleng" aria-hidden="true"></div>
+
+      <section id="galeri" class="bagian merah" aria-labelledby="j-galeri">
+        <div class="isi">
+          <h2 id="j-galeri">Galeri</h2>
+          <div class="kisi" id="kisi-galeri"></div>
+        </div>
+      </section>
+
+      <div class="poleng" aria-hidden="true" id="poleng-hadiah"></div>
+
+      <section id="hadiah" class="bagian hijau" aria-labelledby="j-hadiah" hidden>
+        <div class="isi">
+          <h2 id="j-hadiah">Hadiah</h2>
+          <p>Doa restu Anda sudah menjadi hadiah terindah. Bila ingin memberi tanda kasih, Anda dapat mengirimkannya ke rekening berikut.</p>
+          <div id="daftar-hadiah"></div>
+        </div>
+      </section>
+
+      <div class="poleng" aria-hidden="true"></div>
+
+      <section id="ucapan" class="bagian merah" aria-labelledby="j-ucapan">
+        <div class="isi">
+          <h2 id="j-ucapan">Konfirmasi dan ucapan</h2>
+          <p>Mohon konfirmasi kehadiran dan tinggalkan ucapan untuk kami.</p>
+          <form id="form-ucapan" novalidate>
+            <div class="isian">
+              <label for="nama">Nama Anda</label>
+              <input id="nama" name="nama" type="text" autocomplete="name" maxlength="60" required aria-describedby="e-nama">
+              <p class="error" id="e-nama" role="alert"></p>
+            </div>
+            <fieldset>
+              <legend>Kehadiran</legend>
+              <div class="pilihan">
+                <label><input type="radio" name="hadir" value="hadir" checked><span>Hadir</span></label>
+                <label><input type="radio" name="hadir" value="ragu"><span>Belum pasti</span></label>
+                <label><input type="radio" name="hadir" value="tidak"><span>Tidak hadir</span></label>
+              </div>
+            </fieldset>
+            <div class="isian">
+              <label for="jumlah">Jumlah tamu</label>
+              <input id="jumlah" name="jumlah" type="number" inputmode="numeric" min="1" max="10" value="1" aria-describedby="e-jumlah">
+              <p class="error" id="e-jumlah" role="alert"></p>
+            </div>
+            <div class="isian">
+              <label for="ucapan-isi">Ucapan dan doa</label>
+              <textarea id="ucapan-isi" name="ucapan" rows="4" maxlength="300"></textarea>
+            </div>
+            <button type="submit" class="tombol">Kirim lewat WhatsApp</button>
+            <p class="catatan">Pesan akan terbuka di WhatsApp dan dikirim langsung ke keluarga mempelai.</p>
+          </form>
+        </div>
+      </section>
+
+      <div class="poleng" aria-hidden="true"></div>
+
+      <section id="penutup" class="bagian hijau">
+        <div class="isi">
+          <img class="kamboja-kecil" src="assets/img/kamboja.svg" alt="" width="120" height="150">
+          <p data-isi="kalimatPenutup"></p>
+          <p class="salam-akhir">Om Shanti, Shanti, Shanti Om</p>
+          <p class="nama-penutup">
+            <span data-isi="pria.panggilan"></span>
+            <span class="dan" aria-hidden="true">&amp;</span>
+            <span data-isi="wanita.panggilan"></span>
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <button type="button" id="musik" class="musik" aria-pressed="false" aria-label="Putar musik" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+      <path class="ikon-bunyi" d="M3 9v6h4l5 4V5L7 9H3z M15.5 8.5a5 5 0 0 1 0 7 M18 6a8.5 8.5 0 0 1 0 12" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <path class="ikon-senyap" d="M4 4l16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+  </button>
+  <p id="toast" class="toast" role="status" aria-live="polite"></p>
+  <audio id="audio" loop preload="none"></audio>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/util.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

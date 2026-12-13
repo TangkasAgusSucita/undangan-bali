@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 600" width="200" height="600" role="img" aria-label="Separuh gerbang candi bentar">
+<defs><linearGradient id="batu" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1c0806"/><stop offset=".7" stop-color="#3d130d"/><stop offset="1" stop-color="#52190f"/></linearGradient></defs>
+<path d="M200,600 L0,600 L0,520 L28,520 L28,430 L60,430 L60,340 L92,340 L92,250 L122,250 L122,170 L150,170 L150,100 L174,100 L174,50 L188,50 L188,18 L200,0 Z" fill="url(#batu)"/>
+<rect x="160" y="110" width="30" height="50" fill="none" stroke="#d9a441" stroke-opacity=".55" stroke-width="1.2"/>
+<path d="M175.0,129.0 L181.0,135.0 L175.0,141.0 L169.0,135.0Z" fill="#d9a441" fill-opacity=".8"/>
+<rect x="132" y="180" width="58" height="60" fill="none" stroke="#d9a441" stroke-opacity=".55" stroke-width="1.2"/>
+<path d="M161.0,198.4 L172.6,210.0 L161.0,221.6 L149.4,210.0Z" fill="#d9a441" fill-opacity=".8"/>
+<rect x="102" y="260" width="88" height="70" fill="none" stroke="#d9a441" stroke-opacity=".55" stroke-width="1.2"/>
+<path d="M146.0,281.0 L160.0,295.0 L146.0,309.0 L132.0,295.0Z" fill="#d9a441" fill-opacity=".8"/>
+<rect x="70" y="350" width="120" height="70" fill="none" stroke="#d9a441" stroke-opacity=".55" stroke-width="1.2"/>
+<path d="M130.0,371.0 L144.0,385.0 L130.0,399.0 L116.0,385.0Z" fill="#d9a441" fill-opacity=".8"/>
+<rect x="38" y="440" width="152" height="70" fill="none" stroke="#d9a441" stroke-opacity=".55" stroke-width="1.2"/>
+<path d="M114.0,461.0 L128.0,475.0 L114.0,489.0 L100.0,475.0Z" fill="#d9a441" fill-opacity=".8"/>
+<rect x="10" y="530" width="180" height="60" fill="none" stroke="#d9a441" stroke-opacity=".55" stroke-width="1.2"/>
+<path d="M100.0,548.0 L112.0,560.0 L100.0,572.0 L88.0,560.0Z" fill="#d9a441" fill-opacity=".8"/>
+<path d="M200,600 L0,600 L0,520 L28,520 L28,430 L60,430 L60,340 L92,340 L92,250 L122,250 L122,170 L150,170 L150,100 L174,100 L174,50 L188,50 L188,18 L200,0 Z" fill="none" stroke="#d9a441" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>
